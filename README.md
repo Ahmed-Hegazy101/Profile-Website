@@ -26,7 +26,7 @@
 ### 📸 Project Gallery
 
 <p align="center">
-  <img src="image_one/image1.png" width="30%" style="margin: 5px;" alt="Image 1">
-  <img src="image_two/image2.png" width="30%" style="margin: 5px;" alt="Image 2">
-  <img src="image_three/image3.png" width="30%" style="margin: 5px;" alt="Image 3">
+  <img src="image/image_one.png" width="30%" style="margin: 5px;" alt="Image 1">
+  <img src="image/image_two.png" width="30%" style="margin: 5px;" alt="Image 2">
+  <img src="image/image_three.png" width="30%" style="margin: 5px;" alt="Image 3">
 </p>
