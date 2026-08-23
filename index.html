@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmed Hegazy | Fullstack Developer</title>
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Cairo:wght@400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- FontAwesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <!-- Logo -->
+        <a href="#" class="nav-logo">
+          <div class="logo-badge">AH</div>
+          <div class="logo-name-wrapper">
+            <span class="logo-firstname">Ahmed</span>
+            <span class="logo-lastname">Hegazy</span>
+          </div>
+        </a>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li>
+            <a href="#home" class="nav-link" data-en="Home" data-ar="الرئيسية"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="#services"
+              class="nav-link"
+              data-en="Services"
+              data-ar="الخدمات"
+              >Services</a
+            >
+          </li>
+          <li>
+            <a
+              href="#projects"
+              class="nav-link"
+              data-en="Projects"
+              data-ar="المشاريع"
+              >Projects</a
+            >
+          </li>
+          <li>
+            <a href="#about" class="nav-link" data-en="About Me" data-ar="عني"
+              >About Me</a
+            >
+          </li>
+          <li>
+            <a
+              href="#contact"
+              class="nav-link"
+              data-en="Contact"
+              data-ar="اتصل بي"
+              >Contact</a
+            >
+          </li>
+        </ul>
+
+        <div class="nav-right-actions">
+          <a
+            href="#contact"
+            class="btn-primary-nav"
+            data-en="Get in touch"
+            data-ar="تواصل معي"
+            >Get in touch</a
+          >
+          <div class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section">
+      <div class="hero-bg-icons">
+        <i class="fa-brands fa-react"></i>
+        <i class="fa-brands fa-js"></i>
+        <i class="fa-brands fa-git-alt"></i>
+        <i class="fa-brands fa-docker"></i>
+        <i class="fa-brands fa-python"></i>
+        <i class="fa-brands fa-node"></i>
+        <i class="fa-solid fa-code"></i>
+        <i class="fa-brands fa-html5"></i>
+      </div>
+      <div class="container hero-content-wrapper">
+        <p
+          class="hero-greeting"
+          data-en="Hello! I'm <span class='name-highlight'>AHMED HEGAZY</span>"
+          data-ar="مرحباً! أنا <span class='name-highlight'>أحمد حجازي</span>"
+        >
+          Hello! I'm <span class="name-highlight">AHMED HEGAZY</span>
+        </p>
+        <h1
+          class="hero-title"
+          data-en="FULLSTACK DEVELOPER"
+          data-ar="مطور Fullstack"
+        >
+          FULLSTACK DEVELOPER
+        </h1>
+        <p
+          class="hero-subtitle"
+          data-en="I turn ideas into functional, high-performance digital experiences."
+          data-ar="أحول الأفكار إلى تجارب رقمية وظيفية وعالية الأداء."
+        >
+          I turn ideas into functional, high-performance digital experiences.
+        </p>
+
+        <div class="hero-action-btns">
+          <a
+            href="#contact"
+            class="btn btn-blue"
+            data-en="Get in touch"
+            data-ar="تواصل معي"
+            >Get in touch</a
+          >
+          <a
+            href="#services"
+            class="btn btn-dark"
+            data-en="Explore Services"
+            data-ar="استعراض الخدمات"
+            >Explore Services</a
+          >
+        </div>
+
+        <div class="hero-social-stats">
+          <div class="social-icons">
+            <a
+              href="https://www.linkedin.com/in/ahmed-hegazy-b3a91628a/"
+              target="_blank"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a href="https://github.com/Ahmed-Hegazy101" target="_blank"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a href="mailto:ahmedhegazy4254@gmail.com"
+              ><i class="fa-solid fa-envelope"></i
+            ></a>
+          </div>
+          <div class="stats-divider"></div>
+          <div class="stats-item">
+            <span class="stat-num">+1</span>
+            <span
+              class="stat-label"
+              data-en="Years Experience"
+              data-ar="سنوات الخبرة"
+              >Years Experience</span
+            >
+          </div>
+          <div class="stats-item">
+            <span class="stat-num">+7</span>
+            <span class="stat-label" data-en="Projects" data-ar="المشاريع"
+              >Projects</span
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-container">
+      <!-- Services Section -->
+      <section id="services" class="section services-section">
+        <h2
+          class="section-heading"
+          data-en="My Services"
+          data-ar="خدماتي البرمجية"
+        >
+          My Services
+        </h2>
+        <p
+          class="section-subheading"
+          data-en="Professional development solutions tailored to elevate your business and ideas."
+          data-ar="حلول تطوير احترافية مصممة خصيصاً للارتقاء بعملك وأفكارك."
+        >
+          Professional development solutions tailored to elevate your business
+          and ideas.
+        </p>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <h3 data-en="Front-End Development" data-ar="تطوير واجهات المستخدم">
+              Front-End Development
+            </h3>
+            <p
+              data-en="Building responsive, modern, and high-performance user interfaces using HTML5, CSS3, JavaScript, Tailwind CSS, and React.js."
+              data-ar="بناء واجهات مستخدم تفاعلية، متجاوبة وعالية الأداء باستخدام أحدث التقنيات."
+            >
+              Building responsive, modern, and high-performance user interfaces
+              using HTML5, CSS3, JavaScript, Tailwind CSS, and React.js.
+            </p>
+            <div class="service-actions">
+              <a
+                href="mailto:ahmedhegazy4254@gmail.com?subject=Inquiry about Front-End Development"
+                class="btn-service-email"
+                data-en="Email Me"
+                data-ar="راسلني بريدياً"
+              >
+                <i class="fa-solid fa-envelope"></i> Email Me
+              </a>
+              <a
+                href="https://wa.me/2001023684919?text=Hello%20Ahmed,%20I'm%20interested%20in%20Front-End%20Development%20services."
+                target="_blank"
+                class="btn-service-whatsapp"
+                data-en="WhatsApp"
+                data-ar="واتساب"
+              >
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-server"></i>
+            </div>
+            <h3 data-en="Back-End Development" data-ar="تطوير الأنظمة الخلفية">
+              Back-End Development
+            </h3>
+            <p
+              data-en="Developing secure and scalable server-side logic, APIs, and database architectures using C#, ASP.NET Core, and SQL Server."
+              data-ar="تطوير منطق الخوادم والـ APIs الآمنة والقابلة للتوسع باستخدام C# و ASP.NET Core."
+            >
+              Developing secure and scalable server-side logic, APIs, and
+              database architectures using C#, ASP.NET Core, and SQL Server.
+            </p>
+            <div class="service-actions">
+              <a
+                href="mailto:ahmedhegazy4254@gmail.com?subject=Inquiry about Back-End Development"
+                class="btn-service-email"
+                data-en="Email Me"
+                data-ar="راسلني بريدياً"
+              >
+                <i class="fa-solid fa-envelope"></i> Email Me
+              </a>
+              <a
+                href="https://wa.me/2001023684919?text=Hello%20Ahmed,%20I'm%20interested%20in%20Back-End%20Development%20services."
+                target="_blank"
+                class="btn-service-whatsapp"
+                data-en="WhatsApp"
+                data-ar="واتساب"
+              >
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <h3
+              data-en="Full-Stack Web Applications"
+              data-ar="تطوير تطبيقات Full-Stack متكاملة"
+            >
+              Full-Stack Web Applications
+            </h3>
+            <p
+              data-en="End-to-end web application development combining stunning front-end interfaces with robust back-end systems for complete digital products."
+              data-ar="تطوير تطبيقات الويب من البداية للنهاية بدمج الواجهات الاحترافية مع الأنظمة الخلفية القوية."
+            >
+              End-to-end web application development combining stunning
+              front-end interfaces with robust back-end systems for complete
+              digital products.
+            </p>
+            <div class="service-actions">
+              <a
+                href="mailto:ahmedhegazy4254@gmail.com?subject=Inquiry about Full-Stack Development"
+                class="btn-service-email"
+                data-en="Email Me"
+                data-ar="راسلني بريدياً"
+              >
+                <i class="fa-solid fa-envelope"></i> Email Me
+              </a>
+              <a
+                href="https://wa.me/2001023684919?text=Hello%20Ahmed,%20I'm%20interested%20in%20Full-Stack%20Development%20services."
+                target="_blank"
+                class="btn-service-whatsapp"
+                data-en="WhatsApp"
+                data-ar="واتساب"
+              >
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Top Featured Projects Section -->
+      <section id="projects" class="section projects-section">
+        <h2
+          class="section-heading"
+          data-en="Top Featured Projects"
+          data-ar="أبرز المشاريع المميزة"
+        >
+          Top Featured Projects
+        </h2>
+        <p
+          class="section-subheading"
+          data-en="No featured projects at the moment. Check back soon! 🤩"
+          data-ar="لا توجد مشاريع مميزة في الوقت الحالي. تحقق مرة أخرى قريباً! 🤩"
+        >
+          No featured projects at the moment. Check back soon! 🤩
+        </p>
+
+        <div class="see-all-repos">
+          <a
+            href="https://github.com/Ahmed-Hegazy101?tab=repositories"
+            target="_blank"
+            data-en="See All Repos (7)"
+            data-ar="عرض كل المستودعات (7)"
+            >See All Repos (7)</a
+          >
+        </div>
+      </section>
+
+      <!-- About Me Section (With Profile Image Container) -->
+      <section id="about" class="section about-section">
+        <h2 class="section-heading" data-en="About Me" data-ar="نبذة عني">
+          About Me
+        </h2>
+
+        <div class="about-content-wrapper">
+          <!-- Profile Image Box -->
+          <div class="about-image-box">
+            <img
+              src="image/personal.jpg"
+              alt="Ahmed Hegazy"
+              class="profile-img"
+            />
+            <div class="img-glow-effect"></div>
+          </div>
+
+          <!-- About Text Details -->
+          <div class="about-details">
+            <div class="about-grid">
+              <p
+                class="about-text"
+                data-en="I started my journey in the world of web, driven by a passion for problem-solving and making a tangible impact. Over time, I evolved into a successful fullstack developer—a true driver of technology, ability to create scalable, innovative solutions."
+                data-ar="بدأت رحلتي في عالم الويب مدفوعاً بشغف حل المشكلات وصناعة التأثير الحقيقي. مع مرور الوقت، تطورت لأصبح مطور Fullstack ناجحاً وقادراً على ابتكار حلول قابلة للتوسع."
+              >
+                I started my journey in the world of web, driven by a passion
+                for problem-solving and making a tangible impact. Over time, I
+                evolved into a successful fullstack developer—a true driver of
+                technology, ability to create scalable, innovative solutions.
+              </p>
+              <p
+                class="about-text"
+                data-en="Now, as a fullstack developer, I channel my analytical thinking and passion to building high-performance applications. With hands-on experience in front-end and back-end development, I specialize in crafting seamless digital experiences and optimizing systems for efficiency."
+                data-ar="الآن، كمطور Fullstack، أوظف تفكيري التحليلي وشغفي لبناء تطبيقات عالية الأداء. مع خبرة عملية في تطوير الواجهات والخلفيات، أتخصص في صياغة تجارب رقمية سلسة وتحسين كفاءة الأنظمة."
+              >
+                Now, as a fullstack developer, I channel my analytical thinking
+                and passion to building high-performance applications. With
+                hands-on experience in front-end and back-end development, I
+                specialize in crafting seamless digital experiences and
+                optimizing systems for efficiency.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="why-heading"
+          data-en="Why You Should Hire Me"
+          data-ar="لماذا يجب عليك توظيفي"
+        >
+          Why You Should Hire Me
+        </div>
+        <div class="skills-pills">
+          <span
+            class="pill"
+            data-en="Strong Problem-Solving Skills"
+            data-ar="مهارات قوية في حل المشكلات"
+            >Strong Problem-Solving Skills</span
+          >
+          <span
+            class="pill"
+            data-en="Critical Thinking"
+            data-ar="التفكير النقدي"
+            >Critical Thinking</span
+          >
+          <span
+            class="pill"
+            data-en="Leadership Skills"
+            data-ar="مهارات القيادة"
+            >Leadership Skills</span
+          >
+          <span
+            class="pill"
+            data-en="Communication & Collaboration"
+            data-ar="التواصل والتعاون"
+            >Communication & Collaboration</span
+          >
+          <span
+            class="pill"
+            data-en="Adaptability & Continuous Learning"
+            data-ar="التكيف والتعلم المستمر"
+            >Adaptability & Continuous Learning</span
+          >
+        </div>
+
+        <!-- Tech stack mini icons row -->
+        <div class="tech-stack-row">
+          <i class="fa-brands fa-react" title="React"></i>
+          <i class="fa-brands fa-js" title="JavaScript"></i>
+          <i class="fa-brands fa-html5" title="HTML5"></i>
+          <i class="fa-brands fa-css3-alt" title="CSS3"></i>
+          <i class="fa-brands fa-node" title="Node.js"></i>
+          <i class="fa-solid fa-code" title="C# / .NET"></i>
+          <i class="fa-brands fa-git-alt" title="Git"></i>
+          <i class="fa-brands fa-github" title="GitHub"></i>
+          <i class="fa-brands fa-python" title="Python"></i>
+          <i class="fa-brands fa-figma" title="Figma"></i>
+        </div>
+      </section>
+
+      <!-- Contact Me Section -->
+      <section id="contact" class="section contact-section">
+        <h2 class="section-heading" data-en="Contact Me" data-ar="اتصل بي">
+          Contact Me
+        </h2>
+
+        <form
+          class="contact-form"
+          onsubmit="
+            event.preventDefault();
+            alert('Message sent successfully!');
+          "
+        >
+          <div class="form-row">
+            <input
+              type="text"
+              placeholder="Full Name"
+              required
+              data-en-placeholder="Full Name"
+              data-ar-placeholder="الاسم الكامل"
+            />
+            <input
+              type="email"
+              placeholder="Email Address"
+              required
+              data-en-placeholder="Email Address"
+              data-ar-placeholder="البريد الإلكتروني"
+            />
+          </div>
+          <div class="form-row">
+            <input
+              type="tel"
+              placeholder="Phone Number"
+              data-en-placeholder="Phone Number"
+              data-ar-placeholder="رقم الهاتف"
+            />
+            <input
+              type="text"
+              placeholder="Service or Subject"
+              data-en-placeholder="Service or Subject"
+              data-ar-placeholder="الخدمة أو الموضوع"
+            />
+          </div>
+          <div class="form-select-wrapper">
+            <select>
+              <option data-en="Select a service..." data-ar="اختر خدمة...">
+                Select a service...
+              </option>
+              <option data-en="Fullstack Development" data-ar="تطوير Fullstack">
+                Fullstack Development
+              </option>
+              <option
+                data-en="Front-End Development"
+                data-ar="تطوير واجهات أمامية"
+              >
+                Front-End Development
+              </option>
+              <option
+                data-en="Back-End Development"
+                data-ar="تطوير أنظمة خلفية"
+              >
+                Back-End Development
+              </option>
+            </select>
+          </div>
+          <textarea
+            rows="5"
+            placeholder="Project Details..."
+            required
+            data-en-placeholder="Project Details..."
+            data-ar-placeholder="تفاصيل المشروع..."
+          ></textarea>
+          <button
+            type="submit"
+            class="btn btn-blue btn-submit"
+            data-en="Send"
+            data-ar="إرسال"
+          >
+            Send
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-social">
+        <a
+          href="https://www.linkedin.com/in/ahmed-hegazy-b3a91628a/"
+          target="_blank"
+          ><i class="fa-brands fa-linkedin-in"></i
+        ></a>
+        <a href="https://github.com/Ahmed-Hegazy101" target="_blank"
+          ><i class="fa-brands fa-github"></i
+        ></a>
+        <a href="mailto:ahmedhegazy4254@gmail.com"
+          ><i class="fa-solid fa-envelope"></i
+        ></a>
+      </div>
+      <p class="footer-contact-num">+20 01023684919</p>
+      <p class="footer-copy">&copy; 2026 Ahmed Hegazy. All rights reserved.</p>
+    </footer>
+
+    <!-- Floating Actions Container (Language & Theme Toggles) -->
+    <div class="floating-controls">
+      <!-- Theme Toggle Button -->
+      <button
+        id="theme-toggle-floating"
+        class="floating-ctrl-btn"
+        title="Toggle Theme"
+      >
+        <i class="fa-solid fa-moon" id="theme-icon"></i>
+      </button>
+
+      <!-- Language Toggle Button -->
+      <button
+        id="lang-toggle-floating"
+        class="floating-ctrl-btn"
+        title="Switch Language"
+      >
+        <i class="fa-solid fa-globe"></i> <span id="lang-text">AR</span>
+      </button>
+    </div>
+
+    <!--  WhatsApp Button -->
+    <a
+      href="https://wa.me/2001023684919"
+      target="_blank"
+      class="floating-whatsapp-btn"
+      title="Chat on WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="main.js"></script>
+  </body>
+</html>
