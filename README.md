@@ -23,6 +23,10 @@
 ---
 
 
-### 📊 GitHub Stats
+### 📸 Project Gallery
 
-![Ahmed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ahmed-Hegazy101&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="image/image1.png" width="30%" style="margin: 5px;" alt="Image 1">
+  <img src="image/image2.png" width="30%" style="margin: 5px;" alt="Image 2">
+  <img src="image/image3.png" width="30%" style="margin: 5px;" alt="Image 3">
+</p>
