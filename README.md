@@ -8,12 +8,10 @@
 
 ### 🛠️ Tech Stack & Tools
 
-* **Programming Languages:** C#, Python, JavaScript, Dart
+* **Programming Languages:** C#, JavaScript
 * **Back-End:** ASP.NET Core, RESTful APIs, Entity Framework Core
 * **Front-End:** HTML5, CSS3, JavaScript, Tailwind CSS, Responsive Design
-* **Mobile Development:** Flutter & Android Studio
-* **Databases & Tools:** SQL Server, Git, GitHub, VS Code, Visual Studio
-* **Concepts:** Digital Signal Processing (DSP), Data Structures, Algorithms, OOP
+* **Databases & Tools:** SQL Server
 
 ---
 
@@ -24,8 +22,7 @@
 
 ---
 
+
 ### 📊 GitHub Stats
 
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=Ahmed-Hegazy101&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-</p>
+![Ahmed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ahmed-Hegazy101&show_icons=true&theme=tokyonight&hide_border=true)
